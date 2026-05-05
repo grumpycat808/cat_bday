@@ -1,0 +1,9 @@
+{
+  "name": "cat-bday",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "nodemon server/index.js",
+    "client": "npm run dev --prefix client",
+    "dev": "npm run server & npm run client"
+  }
+}
